@@ -1,4 +1,5 @@
 // app/dashboard/products/[id]/edit/page.tsx
+import FormShell from "@/components/FormShell";
 import { ProductForm } from "@/components/ProductForm";
 import { getProductByID } from "@/services/DataSource";
 import { notFound } from "next/navigation";
@@ -23,10 +24,9 @@ export default async function EditProductPage({ params }: RouteParams) {
     notFound();
   }
 
-  return (
-    <main className="flex min-h-screen flex-col items-center gap-6 p-8">
-      <h1 className="text-3xl font-bold">Editar accesorio</h1>
+    return (
+    <FormShell title="Editar" accent="accesorio">
       <ProductForm product={product} />
-    </main>
+    </FormShell>
   );
 }

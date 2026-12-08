@@ -1,4 +1,5 @@
 import { CitaForm } from "@/components/CitaForm";
+import FormShell from "@/components/FormShell";
 import { getCitaByID } from "@/services/CitasDataSource";
 import { notFound } from "next/navigation";
 
@@ -22,10 +23,9 @@ export default async function EditCitaPage({ params }: RouteParams) {
     notFound();
   }
 
-  return (
-    <main className="flex min-h-screen flex-col items-center gap-6 p-8">
-      <h1 className="text-3xl font-bold">Editar cita</h1>
+    return (
+    <FormShell title="Editar" accent="cita">
       <CitaForm cita={cita} />
-    </main>
+    </FormShell>
   );
 }

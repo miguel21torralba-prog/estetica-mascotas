@@ -1,0 +1,60 @@
+body {
+  background: linear-gradient(to bottom, #16383f, #12303a, #0d242c) fixed;
+  min-height: 100vh;
+}
+
+/* Estilo de formularios */
+.form-dark form {
+  width: 100% !important;
+}
+
+.form-dark label {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.form-dark input,
+.form-dark select,
+.form-dark textarea {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  border-radius: 0.75rem !important;
+  color: #fff !important;
+  color-scheme: dark;
+}
+
+.form-dark input::placeholder,
+.form-dark textarea::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.form-dark input:focus,
+.form-dark select:focus,
+.form-dark textarea:focus {
+  outline: none;
+  border-color: #fcd34d !important;
+}
+
+.form-dark select option {
+  background: #12303a;
+  color: #fff;
+}
+
+.form-dark button[type="submit"] {
+  background: #fcd34d !important;
+  color: #0d242c !important;
+  font-weight: 600;
+  border-radius: 0.75rem !important;
+}
+
+.form-dark button[type="submit"]:hover {
+  background: #fbbf24 !important;
+}
+
+.form-dark button[type="reset"] {
+  background: transparent !important;
+  color: rgba(255, 255, 255, 0.8) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 0.75rem !important;
+}

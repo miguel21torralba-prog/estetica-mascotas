@@ -1,10 +1,14 @@
 import { CitaForm } from "@/components/CitaForm";
+import FormShell from "@/components/FormShell";
 
 export default function CortePage() {
   return (
-    <main className="flex min-h-screen flex-col items-center gap-6 p-8">
-      <h1 className="text-3xl font-bold">Agendar corte de pelo</h1>
+    <FormShell
+      title="Agendar"
+      accent="corte de pelo"
+      subtitle="Llena los datos y reservamos tu lugar."
+    >
       <CitaForm cita={{ type: "corte" }} />
-    </main>
+    </FormShell>
   );
 }
