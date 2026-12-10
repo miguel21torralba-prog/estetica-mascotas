@@ -1,4 +1,3 @@
-// components/ServiceCard.tsx
 import Link from "next/link";
 
 type Props = {
