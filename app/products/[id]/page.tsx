@@ -62,7 +62,7 @@ export default async function ProductoDetallePage({ params }: RouteParams) {
             ⭐ {producto.rating} · {producto.stock} disponibles
           </p>
 
-          <button className="w-fit rounded-xl bg-accent px-6 py-3 font-medium text-white">
+          <button className="w-fit cursor-pointer rounded-xl bg-accent px-6 py-3 font-medium text-white transition hover:opacity-90 active:scale-95">
             Agregar al carrito
           </button>
         </div>
